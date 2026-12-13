@@ -29,3 +29,4 @@ YouTubeで動画を開き、説明欄の下の「文字起こしを表示」か�
 
 ## 記事一覧
 
+- 2026-12-13 [Claude Codeで「自分専用のAIエージェント」を育てる入門ガイド](articles/2026-12-13_claude-code-beginner-guide.md)
