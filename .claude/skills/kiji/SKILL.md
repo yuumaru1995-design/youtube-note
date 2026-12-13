@@ -80,16 +80,24 @@ date: YYYY-MM-DD
 
 ### 4. GitHubに反映する
 
+記事は**必ず `main` ブランチに保存する**（ユーザーはGitHubで `main` だけを見ている。別ブランチに保存すると「記事が消えた」ように見える）。
+セッションの既定の作業ブランチが `claude/...` などでも、このリポジトリでは `main` に直接保存してよい（ユーザーの許可済み）。
+
 ```bash
+git checkout main                # 別ブランチにいたら main に移る（作業中の記事ファイルはそのまま持ってこられる）
+git pull --no-rebase origin main # 他のセッションで追加された記事を先に取り込む
 git add articles README.md
 git commit -m "記事を追加: <記事タイトル>"
-git push -u origin <今のブランチ>
+git push origin main
 ```
 
-ネットワークのエラーで失敗したら、間を置いて最大4回まで再試行する。
+- ネットワークのエラーで失敗したら、間を置いて最大4回まで再試行する。
+- push が「先に別の変更がある」と拒否されたら、`git pull --no-rebase origin main` をしてからもう一度 push する。
+  README.md の記事一覧がぶつかった場合は、両方の行を残す（新しい記事を上に）。
+- 記事を消したり、他の記事を上書きしたりしない。
 
 ### 5. 報告する
 
 短く次を伝える: 記事タイトル、文字数、保存場所（GitHub上のリンク:
-`https://github.com/yuumaru1995-design/youtube-note/blob/<ブランチ>/articles/<ファイル名>`）、
+`https://github.com/yuumaru1995-design/youtube-note/blob/main/articles/<ファイル名>`）、
 誤変換などで判断に迷った箇所があればその点。記事の全文はチャットに貼らない。
