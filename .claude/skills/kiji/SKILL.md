@@ -91,5 +91,5 @@ git push -u origin <今のブランチ>
 ### 5. 報告する
 
 短く次を伝える: 記事タイトル、文字数、保存場所（GitHub上のリンク:
-`https://github.com/yuumaru1995-design/mytasks/blob/<ブランチ>/articles/<ファイル名>`）、
+`https://github.com/yuumaru1995-design/youtube-note/blob/<ブランチ>/articles/<ファイル名>`）、
 誤変換などで判断に迷った箇所があればその点。記事の全文はチャットに貼らない。

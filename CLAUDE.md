@@ -1,4 +1,4 @@
-# mytasks
+# youtube-note
 
 藤川勇大さんのリポジトリです。YouTube動画をブログ記事にして `articles/` に保存しています。
 
