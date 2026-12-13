@@ -139,6 +139,11 @@ def looks_blocked(err: Exception) -> bool:
 
 
 def main() -> int:
+    for stream in (sys.stdout, sys.stderr):
+        try:
+            stream.reconfigure(encoding="utf-8")
+        except Exception:  # noqa: BLE001
+            pass
     if len(sys.argv) < 2:
         print(__doc__)
         return 1
@@ -153,7 +158,7 @@ def main() -> int:
     try:
         snippets, meta = fetch_transcript(video_id)
     except Exception as e:  # noqa: BLE001
-        (out / "info.json").write_text(json.dumps(info, ensure_ascii=False, indent=2))
+        (out / "info.json").write_text(json.dumps(info, ensure_ascii=False, indent=2), encoding="utf-8")
         if looks_blocked(e):
             print("BLOCKED: YouTubeがこの環境からのアクセスをロボットと判定して拒否しました。")
         else:
@@ -168,8 +173,8 @@ def main() -> int:
         info["duration"] = fmt_time(info["duration_seconds"])
     text = build_text(snippets)
     info["transcript_chars"] = len(text)
-    (out / "transcript.txt").write_text(text)
-    (out / "info.json").write_text(json.dumps(info, ensure_ascii=False, indent=2))
+    (out / "transcript.txt").write_text(text, encoding="utf-8")
+    (out / "info.json").write_text(json.dumps(info, ensure_ascii=False, indent=2), encoding="utf-8")
     print(json.dumps(info, ensure_ascii=False, indent=2))
     print(f"字幕を保存しました: {out / 'transcript.txt'}")
     print("OK")

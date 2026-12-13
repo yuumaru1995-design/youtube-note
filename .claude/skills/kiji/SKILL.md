@@ -12,6 +12,8 @@ description: YouTube動画を読みやすいブログ記事（です・ます調
 
 ### 1. 字幕を取得する
 
+（Windowsなどで `python3` が見つからない場合は `python` に読み替える。Python自体が入っていない場合は、こちらで入れ方を案内するか、インストールを手伝う。）
+
 ```bash
 python3 scripts/get_transcript.py "<URL>" work/<動画ID>
 ```

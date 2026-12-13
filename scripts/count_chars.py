@@ -20,5 +20,6 @@ def count(md: str) -> int:
 
 
 if __name__ == "__main__":
+    sys.stdout.reconfigure(encoding="utf-8")
     for p in sys.argv[1:]:
-        print(f"{count(Path(p).read_text())}字\t{p}")
+        print(f"{count(Path(p).read_text(encoding='utf-8'))}字\t{p}")
