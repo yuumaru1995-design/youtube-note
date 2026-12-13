@@ -1,15 +1,15 @@
 ---
 title: Webのチャットから「デスクトップ型AI」へ――Claude Codeの力を引き出す「ハーネス」という考え方
-source:
-video_title:
-channel:
+source: https://www.youtube.com/watch?v=CP5gm0YvSXI
+video_title: 【Claude Code完全入門】なぜ我々はClaude Codeを使わなければならないのか？ChatGPT・Geminiとの違い、成果を分ける“ハーネス”の正体、AI活用5段階と実例まで徹底解説
+channel: チャエン【AI研究所】〜仕事で使える最新のAI情報を発信〜 Byデジライズ
 video_length: 48:51
 date: 2026-12-13
 ---
 
 # Webのチャットから「デスクトップ型AI」へ――Claude Codeの力を引き出す「ハーネス」という考え方
 
-> 元動画: （URL未確認）
+> 元動画: [【Claude Code完全入門】なぜ我々はClaude Codeを使わなければならないのか？ChatGPT・Geminiとの違い、成果を分ける“ハーネス”の正体、AI活用5段階と実例まで徹底解説](https://www.youtube.com/watch?v=CP5gm0YvSXI)（チャエン【AI研究所】〜仕事で使える最新のAI情報を発信〜 Byデジライズ）
 
 AIを仕事で使うなら、ブラウザで使うWebのチャットではなく、パソコン上で動く「デスクトップ型のAIエージェント」を使うべきだ――。この動画は、AI導入支援を行う株式会社デジライズの代表が、Claude Code（またはCodex）をローカルで使うことを強くすすめる内容です。この記事では、生成AIの基本から、成果を左右する「ハーネス」という考え方、フォルダーとAGENTS.mdの整え方、実際の活用例までを整理します。
 
