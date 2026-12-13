@@ -29,6 +29,7 @@ YouTubeで動画を開き、説明欄の下の「文字起こしを表示」か�
 
 ## 記事一覧
 
+- 2026-12-13 [新しくなったClaudeデスクトップ完全ガイド――必須の初期設定から、AIを「自分専用の右腕」に育てる方法まで](articles/2026-12-13_claude-desktop-complete-guide.md)
 - 2026-12-13 [初心者でも迷わない Claude Codeのインストール手順と安全な使い方（Mac・Windows対応）](articles/2026-12-13_claude-code-setup.md)
 - 2026-12-13 [Claude Codeは「フォルダー階層」が命――性能を引き出すための整理術](articles/2026-12-13_claude-code-folder-structure.md)
 - 2026-12-13 [Webのチャットから「デスクトップ型AI」へ――Claude Codeの力を引き出す「ハーネス」という考え方](articles/2026-12-13_why-desktop-ai-agent.md)
