@@ -29,3 +29,4 @@ YouTubeで動画を開き、説明欄の下の「文字起こしを表示」か�
 
 ## 記事一覧
 
+- 2026-12-13 [初心者でも迷わない Claude Codeのインストール手順と安全な使い方（Mac・Windows対応）](articles/2026-12-13_claude-code-setup.md)
