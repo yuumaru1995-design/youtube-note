@@ -29,5 +29,6 @@ YouTubeで動画を開き、説明欄の下の「文字起こしを表示」か�
 
 ## 記事一覧
 
+- 2026-12-13 [Claude Codeは「フォルダー階層」が命――性能を引き出すための整理術](articles/2026-12-13_claude-code-folder-structure.md)
 - 2026-12-13 [Webのチャットから「デスクトップ型AI」へ――Claude Codeの力を引き出す「ハーネス」という考え方](articles/2026-12-13_why-desktop-ai-agent.md)
 - 2026-12-13 [Claude Codeで「自分専用のAIエージェント」を育てる入門ガイド](articles/2026-12-13_claude-code-beginner-guide.md)
