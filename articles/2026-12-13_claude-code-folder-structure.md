@@ -1,15 +1,15 @@
 ---
 title: Claude Codeは「フォルダー階層」が命――性能を引き出すための整理術
-source:
-video_title:
-channel: チャエンのAI研究所
+source: https://www.youtube.com/watch?v=GkwMTOmwtJw
+video_title: 【損してる】ClaudeCodeはフォルダ設計が命。同じプロンプトなのに、なぜ差がつくのか？初心者が見落としがちな、CLAUDE.md、ファイル検索のルール、今日やる3ステップを徹底解説。
+channel: チャエン【AI研究所】〜仕事で使える最新のAI情報を発信〜 Byデジライズ
 video_length: 16:58
 date: 2026-12-13
 ---
 
 # Claude Codeは「フォルダー階層」が命――性能を引き出すための整理術
 
-> 元動画: （URL未確認）（チャエンのAI研究所）
+> 元動画: [【損してる】ClaudeCodeはフォルダ設計が命。同じプロンプトなのに、なぜ差がつくのか？初心者が見落としがちな、CLAUDE.md、ファイル検索のルール、今日やる3ステップを徹底解説。](https://www.youtube.com/watch?v=GkwMTOmwtJw)（チャエン【AI研究所】〜仕事で使える最新のAI情報を発信〜 Byデジライズ）
 
 Claude Codeは、Webのチャットとは違い、私たちのパソコン上で動くAIです。そのため、どのフォルダーで開くか、フォルダーやファイルをどう整理しているかによって、返ってくる答えが大きく変わります。この記事では、Claude Codeを使いこなすための「レベル1」にあたるフォルダー階層の考え方と、今日からできる整え方を紹介します。
 
